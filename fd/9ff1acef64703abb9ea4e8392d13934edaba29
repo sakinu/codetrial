@@ -1,0 +1,19 @@
+tests/unit/tasks/defense/attempt.rs
+  s_3bdb666b07b372::t_4adc97deb4d57a 150-153,157
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "fd9ff1acef64703abb9ea4e8392d13934edaba29",
+  "prompts": {},
+  "sessions": {
+    "s_3bdb666b07b372": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "98f166c5-9650-46d9-b0f3-e524e72f07b3",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "sakinu <sakinu080712345@gmail.com>"
+    }
+  }
+}
