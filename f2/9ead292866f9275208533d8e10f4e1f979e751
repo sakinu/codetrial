@@ -1,0 +1,20 @@
+tests/unit/tasks/defense/attempt.rs
+  s_525b522f32d483::t_8f80c1266aa098 157
+  s_525b522f32d483::t_665bca08048431 150-153
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f29ead292866f9275208533d8e10f4e1f979e751",
+  "prompts": {},
+  "sessions": {
+    "s_525b522f32d483": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f0e12312-1b09-4994-ab99-0a3e1213c50a",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "sakinu <sakinu080712345@gmail.com>"
+    }
+  }
+}
