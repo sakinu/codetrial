@@ -1,0 +1,30 @@
+tests/web/contract.rs
+  s_91854df6e7c218::t_1fb446de0564c5 1031-1034
+tests/golden/task-posed.json
+  s_91854df6e7c218::t_5bad7799ec4dd4 57
+tests/browser/compiler-explorer.test.js
+  s_91854df6e7c218::t_928d93e0c7e64b 3005-3027
+  s_91854df6e7c218::t_ee44ee065b8797 3002-3004
+  s_91854df6e7c218::t_5e24358e624aa8 3028-3030
+  s_91854df6e7c218::t_ef1d85b5cdfaef 2985-3001,3031-3053
+web/judges/shared-buffer-keystroke-audit.json
+  s_91854df6e7c218::t_43ebb3e25c5aac 50-67
+problem-bank/judges.json
+  s_91854df6e7c218::t_fb54f8d15f6cee 15942-15959
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1f6a8a2d33537af7eb77a610635b7fcf2bf0599e",
+  "prompts": {},
+  "sessions": {
+    "s_91854df6e7c218": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fdc352d4-493e-4039-bb2a-b89172dd946f",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "sakinu <sakinu080712345@gmail.com>"
+    }
+  }
+}
